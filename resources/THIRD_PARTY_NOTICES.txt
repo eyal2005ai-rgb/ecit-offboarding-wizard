@@ -1,4 +1,4 @@
-ECIT ADMIN CONSOLE - THIRD-PARTY NOTICES
+OFFBOARDING WIZARD FOR M365 - THIRD-PARTY NOTICES
 
 Offboarding Wizard for M365 includes the open-source components listed below. Each component is licensed under its own license, reproduced or referenced below. These licenses, not the ECIT End User License Agreement, govern your use of these components.
 
