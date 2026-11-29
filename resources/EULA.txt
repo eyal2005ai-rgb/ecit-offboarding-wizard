@@ -1,0 +1,125 @@
+OFFBOARDING WIZARD FOR M365 - END USER LICENSE AGREEMENT
+Version 1.0 - effective 29 November 2026
+
+IMPORTANT - READ CAREFULLY. This End User License Agreement (the "Agreement") is a binding agreement between you and ECIT IT Services, a sole proprietorship (osek murshe) registered in Israel, contact: info@ecit.co.il ("ECIT", "we", "us"). "You" means the individual who installs or uses the Software and, where that individual acts for an organization (an employer, a client or a managed-service customer), also that organization. If you accept on behalf of an organization, you confirm that you are authorized to bind it.
+
+BY CLICKING "I ACCEPT", OR BY INSTALLING, COPYING, OPENING OR USING THE OFFBOARDING WIZARD FOR M365, INCLUDING ITS INSTALLERS, PROGRAM FILES, SCRIPTS (INCLUDING THE POWERSHELL SCRIPTS IT GENERATES), DOCUMENTATION, REPORT TEMPLATES AND ANY UPDATES (the "Software"), YOU AGREE TO THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
+
+THE SOFTWARE MAKES REAL CHANGES TO YOUR MICROSOFT 365 TENANT, SOME OF WHICH CANNOT BE UNDONE. PLEASE READ SECTIONS 3, 4, 8 AND 9 IN PARTICULAR.
+
+
+1. WHO THE SOFTWARE IS FOR
+1.1 The Software is a professional tool intended solely for IT administrators, IT service providers and organizations, for business purposes. It is not intended for consumers or for personal, household or family use.
+1.2 You must be at least 18 years old and legally able to enter into this Agreement.
+
+
+2. LICENSE
+2.1 Subject to this Agreement, ECIT grants you a free-of-charge, non-exclusive, non-transferable, non-sublicensable, revocable license to install and use the Software on computers you own or control, solely to administer Microsoft 365 / Microsoft Entra tenants that you own or that you are authorized in writing (or otherwise lawfully authorized) to administer, including for your managed-service customers.
+2.2 The Software is licensed, not sold. ECIT and its licensors keep all rights, title and interest in the Software, including all intellectual property rights. All rights not expressly granted to you are reserved.
+2.3 The Software is free of charge. ECIT may in the future offer paid editions, services or support under separate terms; nothing in this Agreement obliges you to buy them or obliges ECIT to offer them.
+
+
+3. RESTRICTIONS
+Except as expressly permitted by this Agreement or by mandatory law, you must not, and must not allow anyone else to:
+(a) sell, rent, lease, lend, sublicense, publish, distribute or otherwise make the Software available to any third party, except that you may share the unmodified official installer within your own organization or with a customer whose tenant you administer;
+(b) copy, modify, translate, adapt or create derivative works of the Software, or decompile, disassemble or reverse engineer it, except to the extent that applicable law expressly permits this despite this restriction, or as the license of an open-source component allows for that component (see Section 15);
+(c) remove, hide or alter the ECIT name, logo, contact details, copyright notices or this Agreement in the Software or in any report, file or screen it produces;
+(d) use the Software on any tenant, account, user or system that you are not authorized to administer, or to gain or attempt to gain unauthorized access to any computer, network or data;
+(e) use the Software in breach of any law, including privacy, data-protection, employment, computer-crime and export-control laws, or in breach of Microsoft's terms of service; or
+(f) use the Software to build a competing product, or present the Software, or any part of it, as your own.
+
+
+4. THE SOFTWARE MAKES CHANGES TO YOUR TENANT - YOUR RESPONSIBILITY
+4.1 The Software makes real, immediate changes in your Microsoft 365 / Microsoft Entra tenant, including blocking sign-in, resetting passwords, removing authentication (MFA) methods, revoking sessions, removing group and team memberships, disabling devices and removing licenses. Some of these changes cannot be undone automatically: removed authentication methods cannot be restored, and after licenses are removed Microsoft may delete the user's mailbox and OneDrive data once Microsoft's retention period ends.
+4.2 The Software shows a preview ("dry run") and asks you to confirm before it makes changes. That preview is a convenience only and does not shift any responsibility to ECIT. You alone decide whether to run an action, and you are solely responsible for:
+(a) having, and keeping evidence of, the legal and organizational authority to perform each action on each tenant and user;
+(b) choosing the correct tenant and the correct user, and reviewing the preview before confirming;
+(c) complying with your organization's policies and with employment, privacy and other law that applies to the action, including any duty to notify or consult the affected person;
+(d) keeping your own backups and a way to restore access (for example a separate emergency "break-glass" administrator account); and
+(e) every result of the actions you perform or allow, including loss of access, lockout (including of administrator accounts), loss of data, disruption of email or other services, and business interruption.
+4.3 You must test the Software on a test user or test tenant before using it in production.
+4.4 The Software can generate PowerShell scripts (for example for Exchange Online mailbox changes and OneDrive access). You review and run those scripts yourself, with your own credentials and tools. Running a script is an action you perform under this Agreement; ECIT does not run the scripts or check their effect.
+
+
+5. YOUR TENANT, APP REGISTRATION AND PERMISSIONS
+5.1 The Software has no built-in access to any tenant. It signs in through an application registration that you create and control in your own tenant, and it acts only with the delegated permissions of the administrator who signs in, through Microsoft's own sign-in and consent process.
+5.2 You are solely responsible for creating, configuring, securing and deleting that application registration, for the permissions and admin consent you grant, for the administrator roles you assign, and for the security of the computers on which you run the Software.
+5.3 Microsoft may change its services, interfaces, permissions or terms at any time. ECIT is not responsible for any effect of such changes on the Software or on your tenant.
+
+
+6. PRIVACY AND DATA
+6.1 The Software runs on your computer. ECIT does not receive, collect, store or have access to your credentials, sign-in tokens, tenant data, or the personal data of your users. The Software contains no telemetry or analytics. Sign-in tokens are kept in memory only. Connection settings, audit logs and reports are saved only on your computer.
+6.2 For the purposes of the Israeli Protection of Privacy Law, 5741-1981, the GDPR and any similar law, you (or the organization you act for) are the sole controller or database owner of all personal data that you process with the Software. ECIT is not your processor, holder or service provider for that data, and processes none of it.
+6.3 You are responsible for the lawful processing, security and retention of the audit logs and reports the Software creates, which may contain personal data (for example names, email addresses and job titles).
+6.4 If you contact ECIT (for example by email), ECIT will use the information you send only to respond to you.
+
+
+7. NO SUPPORT, UPDATES OR AVAILABILITY OBLIGATION
+ECIT has no obligation to provide support, maintenance, updates, fixes or new versions, to keep the Software available for download, or to keep it working with Microsoft services. ECIT may change, suspend or discontinue the Software at any time. Professional services, if you want them, are available only under a separate written agreement: info@ecit.co.il.
+
+
+8. DISCLAIMER OF WARRANTIES
+8.1 THE SOFTWARE IS PROVIDED FREE OF CHARGE, "AS IS", "AS AVAILABLE" AND "WITH ALL FAULTS". TO THE MAXIMUM EXTENT PERMITTED BY LAW, ECIT DISCLAIMS ALL WARRANTIES, REPRESENTATIONS AND CONDITIONS OF ANY KIND, EXPRESS, IMPLIED OR STATUTORY, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, RELIABILITY, SECURITY OR QUIET ENJOYMENT, AND ANY WARRANTY ARISING FROM A COURSE OF DEALING OR USAGE OF TRADE.
+8.2 Without limiting Section 8.1, ECIT does not warrant that the Software is free of errors, bugs or vulnerabilities; that it will perform every step of an action, or perform it completely or correctly; that a preview will exactly match the result; that it will work with any tenant configuration, licence, policy or future change Microsoft makes; or that its use will satisfy any legal, regulatory, audit or contractual requirement that applies to you.
+8.3 The Software is an early version (0.x). You accept that it may contain defects and that you use it at your own risk.
+8.4 The Software does not provide legal, compliance, HR or security advice.
+8.5 To the extent you are, despite Section 1, considered a consumer under applicable law, nothing in this Agreement limits any right that the law gives you and that cannot be excluded by contract.
+
+
+9. LIMITATION OF LIABILITY
+9.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, ECIT, ITS OWNER, EMPLOYEES, CONTRACTORS AND SUPPLIERS SHALL NOT BE LIABLE TO YOU OR TO ANY THIRD PARTY FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, LOSS OF ACCESS, ACCOUNT LOCKOUT, LOSS OF PROFITS, REVENUE, CONTRACTS, GOODWILL OR REPUTATION, BUSINESS INTERRUPTION, OR COST OF RECOVERY OR SUBSTITUTE SERVICES, HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY (CONTRACT, TORT INCLUDING NEGLIGENCE, BREACH OF STATUTORY DUTY, OR OTHERWISE), ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS AGREEMENT, EVEN IF ECIT WAS ADVISED OF, OR COULD HAVE FORESEEN, THE POSSIBILITY OF SUCH DAMAGES.
+9.2 TO THE MAXIMUM EXTENT PERMITTED BY LAW, ECIT'S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS AGREEMENT SHALL NOT EXCEED ONE HUNDRED NEW ISRAELI SHEKELS (NIS 100).
+9.3 Nothing in this Agreement excludes or limits liability that cannot be excluded or limited under applicable law, including liability for fraud or for damage caused intentionally.
+9.4 You acknowledge that the Software is provided free of charge, that ECIT would not provide it without these limitations, and that they are a fair allocation of risk between the parties.
+9.5 To the extent permitted by law, any claim against ECIT arising out of or related to the Software must be filed within twelve (12) months after the event giving rise to it.
+
+
+10. INDEMNITY
+You will defend, indemnify and hold harmless ECIT, its owner, employees and contractors from and against any claim, demand, proceeding, loss, damage, fine, penalty, cost or expense (including reasonable legal fees) brought by any third party (including your employees, users, customers, an affected employee or a regulator) or incurred by ECIT, arising out of or related to: (a) your use of the Software or of its results; (b) any action you performed or allowed with the Software; (c) your breach of this Agreement; or (d) your breach of any law or of any third party's rights. ECIT will notify you of any such claim and may take part in its defense with counsel of its choice.
+
+
+11. THIRD-PARTY SERVICES AND TRADEMARKS
+11.1 The Software works with services operated by third parties, mainly Microsoft. Your use of those services is governed by their own terms, and ECIT is not responsible for them, for their availability, or for their acts or omissions.
+11.2 Microsoft, Microsoft 365, Microsoft Entra, Windows, Outlook and Teams are trademarks of the Microsoft group of companies. macOS is a trademark of Apple Inc. The Software is not made, endorsed, certified or supported by Microsoft or Apple. Third-party names, including "M365" in the name of the Software, are used only to describe compatibility, and the Software is not affiliated with Microsoft.
+
+
+12. OFFICIAL DOWNLOADS AND SECURITY
+Download the Software only from ecit.co.il or from ECIT's official GitHub repository, and check the published SHA-256 checksum. ECIT has no responsibility for copies obtained from any other source, or for copies that were modified. The installers may not be code-signed, and you accept the security warnings your operating system shows.
+
+
+13. FEEDBACK
+If you send ECIT suggestions, ideas or other feedback, ECIT may use them freely, without any obligation or payment to you.
+
+
+14. EXPORT AND SANCTIONS
+You confirm that you are not located in, and will not use the Software in or for, any country, person or entity that is subject to Israeli, United States, European Union or United Nations sanctions or embargoes, and that you will comply with all applicable export-control laws.
+
+
+15. OPEN-SOURCE COMPONENTS
+The Software includes third-party open-source components (including Qt for Python / PySide6, licensed under the GNU Lesser General Public License version 3). Each such component is licensed under its own license, listed in the THIRD_PARTY_NOTICES file supplied with the Software. If this Agreement conflicts with the license of an open-source component, that license prevails for that component only. Nothing in this Agreement restricts rights you have under such licenses, including any right under the LGPL to replace or modify the LGPL-licensed libraries and to reverse engineer the Software to the extent needed to debug such modifications. ECIT gives no warranty for, and has no liability for, open-source components, to the extent permitted by their licenses and by law.
+
+
+16. TERM AND TERMINATION
+16.1 This Agreement applies from the moment you first accept it or install, open or use the Software, and continues until terminated.
+16.2 You may terminate it at any time by deleting all copies of the Software.
+16.3 It ends automatically, without notice, if you breach it. ECIT may also terminate it, or your right to use the Software, at any time by notice or by publishing a notice on ecit.co.il.
+16.4 On termination you must stop using the Software and delete all copies. Sections 3, 4, 6, 8, 9, 10, 15, 16.4, 17 and 18 survive termination.
+
+
+17. GOVERNING LAW AND JURISDICTION
+This Agreement and any dispute arising out of or related to it or to the Software are governed exclusively by the laws of the State of Israel, without regard to conflict-of-laws rules. The United Nations Convention on Contracts for the International Sale of Goods does not apply. The competent courts in the Tel Aviv-Jaffa district shall have exclusive jurisdiction, and you consent to their jurisdiction. ECIT may nevertheless seek urgent or injunctive relief in any competent court.
+
+
+18. GENERAL
+18.1 Entire agreement: this Agreement is the entire agreement between you and ECIT about the Software and replaces any prior statement, website text or understanding about it. The texts on ecit.co.il and in the documentation describe the Software and do not add any warranty or obligation.
+18.2 Changes: ECIT may publish new versions of this Agreement with new versions of the Software. A new version applies to that version of the Software once you accept it or use it.
+18.3 Severability: if a court finds any provision unenforceable, that provision will be enforced to the maximum extent permitted and modified to the minimum extent necessary, and the rest of this Agreement remains in force.
+18.4 No waiver: a failure or delay by ECIT to enforce any right is not a waiver of that right.
+18.5 Assignment: you may not assign or transfer this Agreement or your rights under it. ECIT may assign this Agreement, including to a successor of its business.
+18.6 Relationship: nothing in this Agreement creates a partnership, employment, agency, service or fiduciary relationship between you and ECIT.
+18.7 Force majeure: ECIT is not responsible for any failure or delay caused by events beyond its reasonable control, including failures of Microsoft or of internet services.
+18.8 Language: this Agreement is written in English. If it is translated, the English version prevails.
+18.9 Notices: notices to ECIT must be sent by email to info@ecit.co.il. ECIT may send notices to you through the Software, by email, or by publishing them on ecit.co.il.
+
+
+ECIT IT Services | info@ecit.co.il | ecit.co.il
